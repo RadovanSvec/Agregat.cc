@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agregat o.z. — Rozcestník projektov</title>
+  <meta name="description" content="Projekty a aktivity občianskeho združenia Agregat o.z. — podujatia v Prešove, Šariš kvíz, SisKart Galéria a Radar.">
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --surface: #ffffff;
+      --text: #141821;
+      --muted: #5a6475;
+      --border: #e3e7ee;
+      --accent: #2563eb;
+      --accent-soft: rgba(37, 99, 235, 0.10);
+      --shadow: 0 6px 24px rgba(15, 23, 42, 0.06);
+      --radius: 16px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0e1117;
+        --surface: #161b24;
+        --text: #eef2f7;
+        --muted: #9aa5b8;
+        --border: #262e3d;
+        --accent: #60a5fa;
+        --accent-soft: rgba(96, 165, 250, 0.14);
+        --shadow: 0 8px 28px rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrap {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 48px 20px 64px;
+    }
+
+    header {
+      margin-bottom: 36px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.9rem, 4vw, 2.6rem);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+    }
+
+    .lead {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1.05rem;
+      max-width: 62ch;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+      margin-bottom: 32px;
+    }
+
+    .card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 22px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      text-decoration: none;
+      color: inherit;
+      box-shadow: var(--shadow);
+      transition: transform 0.16s ease, border-color 0.16s ease;
+    }
+
+    .card:hover,
+    .card:focus-visible {
+      transform: translateY(-2px);
+      border-color: var(--accent);
+      outline: none;
+    }
+
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .card-icon {
+      font-size: 1.5rem;
+      line-height: 1;
+    }
+
+    .card-domain {
+      font-size: 0.8rem;
+      color: var(--muted);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+
+    .card h2 {
+      margin: 0 0 6px;
+      font-size: 1.18rem;
+    }
+
+    .card p {
+      margin: 0 0 16px;
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    .card-cta {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    .social {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 20px 22px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+
+    .social-text strong {
+      display: block;
+      font-size: 1rem;
+      margin-bottom: 2px;
+    }
+
+    .social-text span {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 16px;
+      border-radius: 10px;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.92rem;
+      white-space: nowrap;
+    }
+
+    .btn:hover,
+    .btn:focus-visible {
+      opacity: 0.92;
+      outline: none;
+    }
+
+    footer {
+      margin-top: 40px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.86rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <span class="badge">agregat.cc</span>
+      <h1>Agregat o.z.</h1>
+      <p class="lead">
+        Rozcestník webových projektov a komunitných nástrojov občianskeho združenia Agregat.
+      </p>
+    </header>
+
+    <main class="grid">
+      <a class="card" href="https://podujatia.agregat.cc/">
+        <div>
+          <div class="card-top">
+            <span class="card-icon" aria-hidden="true">📅</span>
+            <span class="card-domain">podujatia.agregat.cc</span>
+          </div>
+          <h2>Podujatia v Prešove a okolí</h2>
+          <p>Denný prehľad kultúrnych, komunitných a verejných podujatí s filtrami a kalendárom do mobilu.</p>
+        </div>
+        <span class="card-cta">Otvoriť prehľad →</span>
+      </a>
+
+      <a class="card" href="https://sariskviz.agregat.cc/">
+        <div>
+          <div class="card-top">
+            <span class="card-icon" aria-hidden="true">🧠</span>
+            <span class="card-domain">sariskviz.agregat.cc</span>
+          </div>
+          <h2>Šariš kvíz</h2>
+          <p>Kvíz o regióne Šariš, miestach, histórii a zaujímavostiach.</p>
+        </div>
+        <span class="card-cta">Spustiť kvíz →</span>
+      </a>
+
+      <a class="card" href="https://siskart.agregat.cc/?profil=silvia-svecova">
+        <div>
+          <div class="card-top">
+            <span class="card-icon" aria-hidden="true">🖼️</span>
+            <span class="card-domain">siskart.agregat.cc</span>
+          </div>
+          <h2>SisKart Galéria</h2>
+          <p>Online galéria a profil Silvie Švecovej.</p>
+        </div>
+        <span class="card-cta">Otvoriť galériu →</span>
+      </a>
+
+      <a class="card" href="https://radar.agregat.cc/">
+        <div>
+          <div class="card-top">
+            <span class="card-icon" aria-hidden="true">📡</span>
+            <span class="card-domain">radar.agregat.cc</span>
+          </div>
+          <h2>Radar</h2>
+          <p>Prehľad a sledovanie aktuálneho diania pod agregat.cc.</p>
+        </div>
+        <span class="card-cta">Otvoriť Radar →</span>
+      </a>
+    </main>
+
+    <section class="social" aria-label="Sociálne siete">
+      <div class="social-text">
+        <strong>Agregat o.z. na Facebooku</strong>
+        <span>Novinky, pozvánky a aktivity združenia na jednom mieste.</span>
+      </div>
+      <a class="btn" href="https://www.facebook.com/OZagregat" target="_blank" rel="noopener">
+        Facebook stránka →
+      </a>
+    </section>
+
+    <footer>
+      <span>© Agregat o.z.</span>
+      <span>agregat.cc</span>
+    </footer>
+  </div>
+</body>
+</html>
