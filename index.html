@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Agregat o.z. — Rozcestník projektov</title>
-  <meta name="description" content="Projekty a aktivity občianskeho združenia Agregat o.z. — podujatia v Prešove, Šariš kvíz, SisKart Galéria a Radar.">
+  <meta name="description" content="Projekty a aktivity občianskeho združenia Agregat o.z. — podujatia v Prešove, Šariš kvíz a šarišsko-slovenský slovník, SiskArt Galéria a Prešovský Radar.">
   <style>
     :root {
       --bg: #f6f7f9;
@@ -196,6 +196,24 @@
       justify-content: space-between;
       gap: 8px;
     }
+
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    footer a:hover,
+    footer a:focus-visible {
+      text-decoration: underline;
+      outline: none;
+    }
+
+    .footer-links {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
   </style>
 </head>
 <body>
@@ -227,8 +245,8 @@
             <span class="card-icon" aria-hidden="true">🧠</span>
             <span class="card-domain">sariskviz.agregat.cc</span>
           </div>
-          <h2>Šariš kvíz</h2>
-          <p>Kvíz o regióne Šariš, miestach, histórii a zaujímavostiach.</p>
+          <h2>Šariš kvíz a slovník</h2>
+          <p>Kvíz o regióne Šariš, miestach, histórii a zaujímavostiach, spolu so šarišsko-slovenským slovníkom.</p>
         </div>
         <span class="card-cta">Spustiť kvíz →</span>
       </a>
@@ -239,7 +257,7 @@
             <span class="card-icon" aria-hidden="true">🖼️</span>
             <span class="card-domain">siskart.agregat.cc</span>
           </div>
-          <h2>SisKart Galéria</h2>
+          <h2>SiskArt Galéria</h2>
           <p>Online galéria a profil Silvie Švecovej.</p>
         </div>
         <span class="card-cta">Otvoriť galériu →</span>
@@ -251,8 +269,8 @@
             <span class="card-icon" aria-hidden="true">📡</span>
             <span class="card-domain">radar.agregat.cc</span>
           </div>
-          <h2>Radar</h2>
-          <p>Prehľad a sledovanie aktuálneho diania pod agregat.cc.</p>
+          <h2>Prešovský Radar</h2>
+          <p>Najnovšie udalosti a aktuálne dianie z Prešova na jednom mieste.</p>
         </div>
         <span class="card-cta">Otvoriť Radar →</span>
       </a>
@@ -270,7 +288,11 @@
 
     <footer>
       <span>© Agregat o.z.</span>
-      <span>agregat.cc</span>
+      <span class="footer-links">
+        <a href="https://www.facebook.com/OZagregat" target="_blank" rel="noopener">Facebook (OZagregat)</a>
+        <span aria-hidden="true">·</span>
+        <span>agregat.cc</span>
+      </span>
     </footer>
   </div>
 </body>
